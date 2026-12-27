@@ -24,7 +24,7 @@ Terraform atom module that provisions a single AWS subnet within a VPC, followin
 
 ```hcl
 module "subnet" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-subnet-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-subnet-aws.git?ref=v1.2.1"
 
   # tf-label context
   namespace = "eg"
